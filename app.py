@@ -28,7 +28,7 @@ button_close = tk.Button(
     text="Close",
     image=button_close_icon,
 )
-button_close.bind("<Button-1",handle_button_press)
+button_close.bind("<Button-1>",handle_button_press)
 button_close.pack()
 
 button_maximize_icon = tk.PhotoImage(
